@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "applicationId": "ee.example.activity_fragmenttabhost",
+  "variantType": "BASE_APK",
+  "elements": [
+    {
+      "outputType": {
+        "type": "MERGED_MANIFESTS"
+      },
+      "apkData": {
+        "type": "MAIN",
+        "splits": [],
+        "versionCode": 1,
+        "versionName": "1.0",
+        "outputFile": "app-debug.apk",
+        "fullName": "debug",
+        "baseName": "debug",
+        "dirName": ""
+      },
+      "path": "AndroidManifest.xml",
+      "properties": {
+        "packageId": "ee.example.activity_fragmenttabhost",
+        "split": "",
+        "minSdkVersion": "16"
+      }
+    }
+  ]
+}

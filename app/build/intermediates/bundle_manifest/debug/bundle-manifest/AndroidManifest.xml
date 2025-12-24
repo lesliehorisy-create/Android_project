@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="ee.example.activity_fragmenttabhost"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="16"
+        android:targetSdkVersion="31" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:debuggable="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/承德避暑山庄"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:testOnly="true"
+        android:theme="@style/AppTheme" >
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.LoginActivity"
+            android:banner="@android:style/Theme.Light.NoTitleBar"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.Content"
+            android:exported="false"
+            android:label="详情" />
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.Regiter"
+            android:exported="false" />
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.MainChangemima"
+            android:exported="false" />
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.New1"
+            android:exported="false" />
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.AddScenicActivity"
+            android:exported="false" />
+        <!-- MapActivity removed: 特色景点改为列表展示（New1） -->
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.MapViewActivity"
+            android:exported="false" />
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.PickLocationActivity"
+            android:exported="false" />
+        <!-- MapActivity removed -->
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.CommentsActivity"
+            android:exported="false" />
+        <activity
+            android:name="ee.example.activity_fragmenttabhost.DiscoverDetailActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

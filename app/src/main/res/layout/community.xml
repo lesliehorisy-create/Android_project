@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="@color/xml_color"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:background="@color/mTbhost_coloe"
+        android:orientation="vertical"
+        android:layout_height="45sp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="18sp"
+            android:layout_marginTop="10sp"
+            android:background="@color/mTbhost_coloe"
+            android:gravity="center"
+            android:text="消息通知"
+            android:textColor="#323232"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:layout_width="22sp"
+            android:layout_height="22sp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="45sp"
+            android:background="@color/mTbhost_coloe"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cleaner"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="45sp" />
+    </RelativeLayout>
+    <TextView
+        android:layout_marginTop="25sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="暂无通知"
+        android:textColor="#CACACA"
+        android:gravity="center"
+        android:textSize="30sp"/>
+</LinearLayout>

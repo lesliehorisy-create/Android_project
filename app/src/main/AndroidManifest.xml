@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="ee.example.activity_fragmenttabhost">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <application
+
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/承德避暑山庄"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".LoginActivity"
+            android:banner="@android:style/Theme.Light.NoTitleBar"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Content"
+            android:label="详情"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Regiter"
+            android:exported="false" />
+        <activity
+            android:name=".MainChangemima"
+            android:exported="false" />
+        <activity
+            android:name=".New1"
+            android:exported="false" />
+        <activity
+            android:name=".AddScenicActivity"
+            android:exported="false" />
+        <!-- MapActivity removed: 特色景点改为列表展示（New1） -->
+        <activity
+            android:name=".MapViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PickLocationActivity"
+            android:exported="false" />
+        <!-- MapActivity removed -->
+        <activity
+            android:name=".CommentsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DiscoverDetailActivity"
+            android:exported="false" />
+
+
+    </application>
+
+</manifest>

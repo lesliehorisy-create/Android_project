@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" >
+    <!--<GridView android:verticalSpacing="2dp"
+        android:numColumns="3"
+        android:horizontalSpacing="2dp"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:id="@+id/gridView" xmlns:tools="http://schemas.android.com/tools"
+        xmlns:android="http://schemas.android.com/apk/res/android"/>-->
+    <!--
+        把FragmentLayout放在FragmentTabHost上面，标签页就在页面底部；
+        反之FragmentLayout在FragmentTabHost下面，标签页就在页面顶部。
+    -->
+    <FrameLayout
+        android:id="@+id/tabcontent_page"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <androidx.fragment.app.FragmentTabHost
+        android:id="@+id/tabhost"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/tabbar_height" />
+
+
+</LinearLayout>
+

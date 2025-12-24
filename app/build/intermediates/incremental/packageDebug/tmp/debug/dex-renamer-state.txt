@@ -1,0 +1,4 @@
+#Wed Dec 24 14:12:45 CST 2025
+base.0=/Users/leslie/Desktop/test_副本/app/build/intermediates/dex/debug/mergeDexDebug/classes.dex
+renamed.0=classes.dex
+path.0=classes.dex

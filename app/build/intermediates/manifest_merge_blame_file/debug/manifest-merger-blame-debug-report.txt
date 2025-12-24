@@ -1,0 +1,129 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="ee.example.activity_fragmenttabhost"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="16"
+8-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="31" />
+9-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:4:5-67
+11-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+12-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:5:5-80
+12-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:5:22-77
+13    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+13-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:6:5-79
+13-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:6:22-76
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:7:5-79
+14-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:7:22-76
+15
+16    <application
+16-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:8:5-60:19
+17        android:allowBackup="true"
+17-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:10:9-35
+18        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+18-->[androidx.core:core:1.3.1] /Users/leslie/.gradle/caches/transforms-2/files-2.1/ae3468b444d41a56f261ecbb8448fe17/core-1.3.1/AndroidManifest.xml:24:18-86
+19        android:debuggable="true"
+20        android:icon="@mipmap/ic_launcher"
+20-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:11:9-43
+21        android:label="@string/承德避暑山庄"
+21-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:12:9-39
+22        android:roundIcon="@mipmap/ic_launcher_round"
+22-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:13:9-54
+23        android:supportsRtl="true"
+23-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:14:9-35
+24        android:testOnly="true"
+25        android:theme="@style/AppTheme" >
+25-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:15:9-40
+26        <activity
+26-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:16:9-24:20
+27            android:name="ee.example.activity_fragmenttabhost.LoginActivity"
+27-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:16:19-48
+28            android:banner="@android:style/Theme.Light.NoTitleBar"
+28-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:17:13-67
+29            android:exported="true" >
+29-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:18:13-36
+30            <intent-filter>
+30-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:19:13-23:29
+31                <action android:name="android.intent.action.MAIN" />
+31-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:20:17-69
+31-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:20:25-66
+32
+33                <category android:name="android.intent.category.LAUNCHER" />
+33-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:22:17-77
+33-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:22:27-74
+34            </intent-filter>
+35        </activity>
+36        <activity
+36-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:25:9-28:40
+37            android:name="ee.example.activity_fragmenttabhost.Content"
+37-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:26:13-36
+38            android:exported="false"
+38-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:28:13-37
+39            android:label="详情" />
+39-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:27:13-31
+40        <activity
+40-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:29:9-31:40
+41            android:name="ee.example.activity_fragmenttabhost.MainActivity"
+41-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:30:13-41
+42            android:exported="false" />
+42-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:31:13-37
+43        <activity
+43-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:32:9-34:40
+44            android:name="ee.example.activity_fragmenttabhost.Regiter"
+44-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:33:13-36
+45            android:exported="false" />
+45-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:34:13-37
+46        <activity
+46-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:35:9-37:40
+47            android:name="ee.example.activity_fragmenttabhost.MainChangemima"
+47-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:36:13-43
+48            android:exported="false" />
+48-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:37:13-37
+49        <activity
+49-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:38:9-40:40
+50            android:name="ee.example.activity_fragmenttabhost.New1"
+50-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:39:13-33
+51            android:exported="false" />
+51-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:40:13-37
+52        <activity
+52-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:41:9-43:40
+53            android:name="ee.example.activity_fragmenttabhost.AddScenicActivity"
+53-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:42:13-46
+54            android:exported="false" />
+54-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:43:13-37
+55        <!-- MapActivity removed: 特色景点改为列表展示（New1） -->
+56        <activity
+56-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:45:9-47:40
+57            android:name="ee.example.activity_fragmenttabhost.MapViewActivity"
+57-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:46:13-44
+58            android:exported="false" />
+58-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:47:13-37
+59        <activity
+59-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:48:9-50:40
+60            android:name="ee.example.activity_fragmenttabhost.PickLocationActivity"
+60-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:49:13-49
+61            android:exported="false" />
+61-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:50:13-37
+62        <!-- MapActivity removed -->
+63        <activity
+63-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:52:9-54:40
+64            android:name="ee.example.activity_fragmenttabhost.CommentsActivity"
+64-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:53:13-45
+65            android:exported="false" />
+65-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:54:13-37
+66        <activity
+66-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:55:9-57:40
+67            android:name="ee.example.activity_fragmenttabhost.DiscoverDetailActivity"
+67-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:56:13-51
+68            android:exported="false" />
+68-->/Users/leslie/Desktop/test_副本/app/src/main/AndroidManifest.xml:57:13-37
+69    </application>
+70
+71</manifest>
